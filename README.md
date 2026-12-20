@@ -24,3 +24,11 @@ An end-to-end **Satellite Signal Intelligence (SIGINT)** and **32-MFSK physical-
 * `scripts/inmarsat_rs31_15_solver.py` — $\text{GF}(2^5)$ Reed-Solomon `RS(31,15)` polynomial, symbol-mapping, and stride verification suite.
 * `results/inmarsat_d_demodulated_symbols.csv` — All 231 demodulated symbols (`0..31`), timestamps, frame/slot indices, frequency residuals (`Hz`), per-tone SNR (`dB`), and 5-bit binary payloads.
 * `results/inmarsat_d_complete_forensics.json` — Complete RF, modulation, and aligned 20-byte frame matrix report.
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
