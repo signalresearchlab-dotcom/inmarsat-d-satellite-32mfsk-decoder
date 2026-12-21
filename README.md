@@ -35,4 +35,4 @@ An end-to-end **Satellite Signal Intelligence (SIGINT)** and **32-MFSK physical-
 
 ## Consulting, Custom R&D & Collaboration
 
-![Signal Research Lab — Consulting & Collaboration](https://github.com/signalresearchlab-dotcom)
+![Signal Research Lab — Consulting & Collaboration](https://raw.githubusercontent.com/signalresearchlab-dotcom/inmarsat-d-satellite-32mfsk-decoder/main/SIGNAL_RESEARCH_LAB_SERVICES.png)
